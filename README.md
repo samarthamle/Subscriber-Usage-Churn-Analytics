@@ -59,7 +59,6 @@ Subscriber_Usage_Churn_Analytics_Capstone_Project/
 │   ├── Subscribes_Catalog_Organization_2.png
 │   └── Subscribes_Catalog_Organization_Flowa_3.png
 │
-├── Pipeline/
 │
 ├── source_code/
 │   ├── telecom_bronze.py
@@ -77,10 +76,9 @@ Subscriber_Usage_Churn_Analytics_Capstone_Project/
 │   └── SQL_Validation.dbquery.ipynb
 │
 ├── README.md
+├── Subscriber_Usage_Churn_Analytics_Presentation.pptx
 └── architecture.md
 ```
-
-> The `Pipeline/` directory is present in the supplied project folder. The exported source files and screenshots are included; the Databricks workspace pipeline configuration itself is managed in the workspace.
 
 ## Data Sources
 
